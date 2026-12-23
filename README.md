@@ -1,19 +1,19 @@
 <div align="center">
 
-<!-- Clean Typing Header (Classic Slate/Silver) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=E5E7EB&center=true&vCenter=true&width=700&lines=S.+Sanath+Kumar;SOC+Analyst+%7C+Detection+Engineering;SIEM+%E2%80%A2+Threat+Hunting+%E2%80%A2+Malware+Analysis;Building+Self-Hosted+Blue+Team+Labs" alt="Typing SVG" />
+<!-- Clean Typing Header (Classic GitHub Steel Blue) -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=S.+Sanath+Kumar;SOC+Analyst+%7C+Detection+Engineering;SIEM+%E2%80%A2+Threat+Hunting+%E2%80%A2+Malware+Analysis;Building+Self-Hosted+Blue+Team+Labs" alt="Typing SVG" />
 
 <br/>
 
-<!-- Quick Action Badges (Classic Muted Palette) -->
+<!-- Quick Action Badges (Classic Red, Blue, Green & Slate) -->
 <a href="https://linkedin.com/in/s-sanath-kumar">
-  <img src="https://img.shields.io/badge/LinkedIn-1F2937?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:s.sanath.kumar.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=E5E7EB" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Location-Mysuru%2C%20India-111827?style=for-the-badge&logo=googlemaps&logoColor=9CA3AF" alt="Location" />
-<img src="https://img.shields.io/badge/Open%20to-SOC%20Roles-334155?style=for-the-badge&logo=statuspage&logoColor=E5E7EB" alt="Status" />
+<img src="https://img.shields.io/badge/Location-Mysuru%2C%20India-1F2937?style=for-the-badge&logo=googlemaps&logoColor=E5E7EB" alt="Location" />
+<img src="https://img.shields.io/badge/Open%20to-SOC%20Roles-15803D?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status" />
 
 </div>
 
@@ -34,29 +34,29 @@
   <tr>
     <td align="center" width="33%">
       <strong>SIEM & Cloud Security</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Splunk-1F2937?style=flat-square&logo=splunk&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Sentinel-1F2937?style=flat-square&logo=microsoftazure&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Azure-1F2937?style=flat-square&logo=microsoftazure&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Fluentd-1F2937?style=flat-square&logo=fluentd&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/KQL-1F2937?style=flat-square&logo=microsoft&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/SPL-1F2937?style=flat-square&logo=splunk&logoColor=E5E7EB" />
+      <img src="https://img.shields.io/badge/Splunk-1F2937?style=flat-square&logo=splunk&logoColor=65A637" />
+      <img src="https://img.shields.io/badge/Sentinel-1F2937?style=flat-square&logo=microsoftazure&logoColor=3B82F6" />
+      <img src="https://img.shields.io/badge/Azure-1F2937?style=flat-square&logo=microsoftazure&logoColor=3B82F6" />
+      <img src="https://img.shields.io/badge/Fluentd-1F2937?style=flat-square&logo=fluentd&logoColor=38BDF8" />
+      <img src="https://img.shields.io/badge/KQL-1F2937?style=flat-square&logo=microsoft&logoColor=3B82F6" />
+      <img src="https://img.shields.io/badge/SPL-1F2937?style=flat-square&logo=splunk&logoColor=65A637" />
     </td>
     <td align="center" width="33%">
       <strong>Network & Deception</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Suricata%20IDS-1F2937?style=flat-square&logo=securityscorecard&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Wireshark-1F2937?style=flat-square&logo=wireshark&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/OpenCanary-1F2937?style=flat-square&logo=linux&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/ntopng-1F2937?style=flat-square&logo=cloudflare&logoColor=E5E7EB" />
+      <img src="https://img.shields.io/badge/Suricata%20IDS-1F2937?style=flat-square&logo=securityscorecard&logoColor=DC2626" />
+      <img src="https://img.shields.io/badge/Wireshark-1F2937?style=flat-square&logo=wireshark&logoColor=38BDF8" />
+      <img src="https://img.shields.io/badge/OpenCanary-1F2937?style=flat-square&logo=linux&logoColor=F59E0B" />
+      <img src="https://img.shields.io/badge/ntopng-1F2937?style=flat-square&logo=cloudflare&logoColor=38BDF8" />
       <img src="https://img.shields.io/badge/Tailscale-1F2937?style=flat-square&logo=tailscale&logoColor=E5E7EB" />
     </td>
     <td align="center" width="33%">
       <strong>Labs, OS & Scripting</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Kali%20Purple-1F2937?style=flat-square&logo=kalilinux&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Ubuntu-1F2937?style=flat-square&logo=ubuntu&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/Bash-1F2937?style=flat-square&logo=gnubash&logoColor=E5E7EB" />
-      <img src="https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=E5E7EB" />
+      <img src="https://img.shields.io/badge/Kali%20Purple-1F2937?style=flat-square&logo=kalilinux&logoColor=58A6FF" />
+      <img src="https://img.shields.io/badge/Ubuntu-1F2937?style=flat-square&logo=ubuntu&logoColor=EA580C" />
+      <img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=3B82F6" />
+      <img src="https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=FACC15" />
+      <img src="https://img.shields.io/badge/Bash-1F2937?style=flat-square&logo=gnubash&logoColor=22C55E" />
+      <img src="https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=FACC15" />
     </td>
   </tr>
 </table>
@@ -85,9 +85,9 @@
 
 <div align="center">
   <a href="mailto:s.sanath.kumar.dev@gmail.com">
-    <img src="https://img.shields.io/badge/s.sanath.kumar.dev%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=E5E7EB" alt="Email" />
+    <img src="https://img.shields.io/badge/s.sanath.kumar.dev%40gmail.com-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://linkedin.com/in/s-sanath-kumar">
-    <img src="https://img.shields.io/badge/linkedin.com%2Fin%2Fs--sanath--kumar-1F2937?style=for-the-badge&logo=linkedin&logoColor=E5E7EB" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/linkedin.com%2Fin%2Fs--sanath--kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
