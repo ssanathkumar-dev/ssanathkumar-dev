@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Clean Typing Header (Classic GitHub Steel Blue) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=S.+Sanath+Kumar;SOC+Analyst+%7C+Detection+Engineering;SIEM+%E2%80%A2+Threat+Hunting+%E2%80%A2+Malware+Analysis;Building+Self-Hosted+Blue+Team+Labs" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=S.+Sanath+Kumar;SOC+Analyst+%7C+Detection+Engineering;SIEM+%E2%80%A2+Threat+Hunting+%E2%80%A2+Malware+Analysis;Building+Self-Hosted+Blue+Team+Labs" alt="Typing SVG" />
 
 <br/>
 
