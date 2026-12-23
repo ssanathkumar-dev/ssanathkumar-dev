@@ -77,7 +77,7 @@
 ### Certifications & Training
 
 * **Completed:** Microsoft Applied Skills (*Get Started with Cloud Security & Monitoring Tasks*) • Deloitte Cyber Job Simulation (Forage) • IBM SkillsBuild (*AI Fundamentals*) • IEEE High Performance Computing (HPC)
-* **In Progress:** **CompTIA Security+ (SY0-701)** & **CEH AI v13**
+* **In Progress:** **CompTIA Security+ (SY0-801)** & **CEH AI v13**
 
 ---
 
