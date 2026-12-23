@@ -1,4 +1,4 @@
-<svg width="700" height="70" viewBox="0 0 700 70" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="100" viewBox="0 0 900 100" xmlns="http://www.w3.org/2000/svg">
   <defs>
     
     <linearGradient id="red-black-grad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -9,7 +9,7 @@
 
     
     <filter id="red-glow" x="-20%" y="-50%" width="140%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -19,7 +19,7 @@
   <style>
     .text {
       font-family: 'Fira Code', monospace;
-      font-size: 26px;
+      font-size: 38px;
       font-weight: 700;
       fill: url(#red-black-grad);
       text-anchor: middle;
@@ -37,8 +37,8 @@
       27%, 100% { opacity: 0; }
     }
   </style>
-  <text x="50%" y="44" class="text t1">S. Sanath Kumar</text>
-  <text x="50%" y="44" class="text t2">SOC Analyst | Detection Engineering</text>
-  <text x="50%" y="44" class="text t3">SIEM • Threat Hunting • Malware Analysis</text>
-  <text x="50%" y="44" class="text t4">Building Self-Hosted Blue Team Labs</text>
+  <text x="50%" y="62" class="text t1">S. Sanath Kumar</text>
+  <text x="50%" y="62" class="text t2">SOC Analyst | Detection Engineering</text>
+  <text x="50%" y="62" class="text t3">SIEM • Threat Hunting • Malware Analysis</text>
+  <text x="50%" y="62" class="text t4">Building Self-Hosted Blue Team Labs</text>
 </svg>
