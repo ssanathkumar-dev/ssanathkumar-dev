@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Red & Black Glowing Animated Header -->
-<img src="./header.svg" alt="S. Sanath Kumar" width="700" />
+<img src="./header.svg" alt="S.Sanath Kumar" width="900" />
 
 <br/>
 
