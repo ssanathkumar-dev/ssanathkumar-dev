@@ -1,8 +1,50 @@
 <div align="center">
 
 <!-- Clean Typing Header (Classic GitHub Steel Blue) -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=S.+Sanath+Kumar;SOC+Analyst+%7C+Detection+Engineering;SIEM+%E2%80%A2+Threat+Hunting+%E2%80%A2+Malware+Analysis;Building+Self-Hosted+Blue+Team+Labs" alt="Typing SVG" />
+<svg width="700" height="70" viewBox="0 0 700 70" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="red-black-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="55%" stop-color="#B91C1C" />
+      <stop offset="100%" stop-color="#1F1F23" />
+    </linearGradient>
 
+    
+    <filter id="red-glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .text {
+      font-family: 'Fira Code', monospace;
+      font-size: 26px;
+      font-weight: 700;
+      fill: url(#red-black-grad);
+      text-anchor: middle;
+      filter: url(#red-glow);
+      opacity: 0;
+      animation: fadeCycle 12s infinite;
+    }
+    .t1 { animation-delay: 0s; }
+    .t2 { animation-delay: 3s; }
+    .t3 { animation-delay: 6s; }
+    .t4 { animation-delay: 9s; }
+    @keyframes fadeCycle {
+      0%, 5% { opacity: 0; }
+      10%, 22% { opacity: 1; }
+      27%, 100% { opacity: 0; }
+    }
+  </style>
+  <text x="50%" y="44" class="text t1">S. Sanath Kumar</text>
+  <text x="50%" y="44" class="text t2">SOC Analyst | Detection Engineering</text>
+  <text x="50%" y="44" class="text t3">SIEM • Threat Hunting • Malware Analysis</text>
+  <text x="50%" y="44" class="text t4">Building Self-Hosted Blue Team Labs</text>
+</svg>
 <br/>
 
 <!-- Quick Action Badges (Classic Red, Blue, Green & Slate) -->
